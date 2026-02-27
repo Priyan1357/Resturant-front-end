@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakfast Menu</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* General Styles */
+.body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background-image: url('https://via.placeholder.com/1920x600');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    font-size: 1.5rem;
+}
+
+/* Menu Card Styles */
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #004085;
+}
+.break{
+    background-color: #a0c5ec;
+}
+
+.decoration{
+    background-color: bisque;
+}
+.navigation{
+    background-color: #007bff;
+}
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light navigation">
+        <a class="navbar-brand" href="#">Breakfast Delight</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#">Home <span class="sr-only">(current)</span></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#menu">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    
+
+    <!-- Menu Section -->
+    <section id="menu" class="container my-5 decoration  "> 
+        <div class="row break">
+            <div class="col-md-12">
+        <h1 class="text-center mb-4">Breakfast Menu</h1>
+        </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="IMAGE/poha.jpg" class="card-img-top" alt="Pancakes" >
+                    <div class="card-body">
+                        <h5 class="card-title">Poha</h5>
+                        <p class="card-text">$0.5 - Healthy Poha start your day healthy.</p>
+                        <button class="btn btn-primary" onclick="showAlert('Poha')">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="IMAGE/omlette.jpg" class="card-img-top" alt="Omelette">
+                    <div class="card-body">
+                        <h5 class="card-title">Omelette</h5>
+                        <p class="card-text">$0.25 - Three-egg omelette with your choice of fillings.</p>
+                        <button class="btn btn-primary" onclick="showAlert('Omelette')">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-4">
+                    <img src="IMAGE/idli.jpg" class="card-img-top" alt="French Toast" >
+                    <div class="card-body">
+                        <h5 class="card-title">Idli</h5>
+                        <p class="card-text">$0.2 - south healthy beakfast.</p>
+                        <button class="btn btn-primary" onclick="showAlert('Idli')">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            
+               
+                               
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-light py-5">
+        <div class="container text-center">
+            <h2>Contact Us</h2>
+            <p>123 Breakfast Street, Food City, FC 12345</p>
+            <p>Email: info@breakfastdelight.com</p>
+            <p>Phone: (123) 456-7890</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2024 Breakfast Delight. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        function showAlert(item) {
+    alert(`Thank you for ordering ${item}!`);
+}
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snacks Menu</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="styles.css" rel="stylesheet">
+    <style>
+        /* styles.css */
+
+/* Hero Section */
+.hero {
+    background: url('hero-bg.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+/* Card Styles */
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">Restaurant</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4">Snacks Menu</h1>
+            <p class="lead">Delicious snacks to tantalize your taste buds!</p>
+        </div>
+    </header>
+
+    <!-- Snacks Menu Section -->
+    <section class="menu py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Snack Item 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="IMAGE/samosha.jpg" class="card-img-top" alt="Snack 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Samosha</h5>
+                            <p class="card-text">Aalo samosha. Delicious and crispy.</p>
+                            <p class="card-text"><strong>$0.1</strong></p>
+                            <button class="btn btn-primary" onclick="showAlert('samosha')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Snack Item 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="IMAGE/pavbhaji.jpg" class="card-img-top" alt="Snack 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Pav bhaji</h5>
+                            <p class="card-text">Bread with aaloo. Sweet and savory.</p>
+                            <p class="card-text"><strong>$0.2</strong></p>
+                            <button class="btn btn-primary" onclick="showAlert('Pav Bhaji')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Snack Item 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="IMAGE/chaat.jpg" class="card-img-top" alt="Snack 3">
+                        <div class="card-body">
+                            <h5 class="card-title">chaat</h5>
+                            <p class="card-text">Desi chaat with desi taste. Spicy .</p>
+                            <p class="card-text"><strong>$0.3</strong></p>
+                            <button class="btn btn-primary" onclick="showAlert('chaat')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2024 Restaurant. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snacks Menu</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="styles.css" rel="stylesheet">
+    <style>
+        /* styles.css */
+
+/* Hero Section */
+.hero {
+    background: url('hero-bg.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+/* Card Styles */
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="#">Restaurant</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item active">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4">Drink makes u noisy</h1>
+            <p class="lead">Tasty drink to tantalize your taste buds!</p>
+        </div>
+    </header>
+
+    <!-- Snacks Menu Section -->
+    <section class="menu py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Snack Item 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="IMAGE/vine.jpg" class="card-img-top" alt="Snack 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Vines</h5>
+                            <p class="card-text">Vines are less alcoholic. </p>
+                            <p class="card-text"><strong>$6</strong></p>
+                            <button class="btn btn-primary" onclick="showAlert('Vines')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="IMAGE/soda drink.jpg" class="card-img-top" alt="Snack 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Shoda drink</h5>
+                            <p class="card-text">shoda with lemon flavour.</p>
+                            <p class="card-text"><strong>$1</strong></p>
+                            <button class="btn btn-primary" onclick="showAlert('Shoda drink')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="IMAGE/Rum.jpg" class="card-img-top" alt="Snack 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Rum</h5>
+                            <p class="card-text">Ancient drink with bitter taste.</p>
+                            <p class="card-text"><strong>$3</strong></p>
+                            <button class="btn btn-primary" onclick="showAlert('Rum')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Snack Item 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="IMAGE/beer.jpg" class="card-img-top" alt="Snack 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Beer</h5>
+                            <p class="card-text">Less alcoholic. Sweet and savory.</p>
+                            <p class="card-text"><strong>$3</strong></p>
+                            <button class="btn btn-primary" onclick="showAlert('Beer')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="IMAGE/cold drink.jpg" class="card-img-top" alt="Snack 2">
+                        <div class="card-body">
+                            <h5 class="card-title">cold drink</h5>
+                            <p class="card-text">Non alchohlic. Sweet and savory.</p>
+                            <p class="card-text"><strong>$1</strong></p>
+                            <button class="btn btn-primary" onclick="showAlert('cold drink')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Snack Item 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="IMAGE/liquor drink.jpg" class="card-img-top" alt="Snack 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Liquor</h5>
+                            <p class="card-text">alcohlic Makes ur mood. Bitter  taste.</p>
+                            <p class="card-text"><strong>$4</strong></p>
+                            <button class="btn btn-primary" onclick="showAlert('Liquor')">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2024 Restaurant. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

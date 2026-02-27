@@ -1,0 +1,960 @@
+<html>
+<head>
+    <title>Home page</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.green.css">
+<style>
+.walpaper-content{
+    position: absolute;
+    top: 20%;
+    left: 40%;
+    width: 100%;
+    height: 300px;
+}
+
+@media only screen and (max-width:600px) {
+      .walpaper-content{
+        position: absolute;
+        top: 20%;
+        left: 40%;}
+      }
+
+.item3{
+  width: 400px;
+  height: 200px;
+  box-shadow: 10px 10px 15px 0 red; 
+  border: 1px black solid;
+  
+  margin: 10px; }
+
+  .logo{
+      
+      background-color: red;
+
+     height: 120px;
+     width: 100px;
+     border-radius: 50%;
+     text-align: center;
+     color: whitesmoke;
+     font-size: 80px;
+    margin-top: -4%;
+    margin-left: 5%;
+     position: absolute;
+     
+ }
+ .heading{
+        
+        font-family: Popping;
+        font-size: 50px;
+        font-weight: 600;
+        font-stretch: normal;
+        line-height: 1.53;
+        letter-spacing: normal;
+        text-align: center;
+        color: white;
+        position: absolute;
+        margin-top: 8%;
+       margin-left: -10%;
+        
+    
+      }  
+
+      .item2{
+        width: 100%;
+         height: 400px;
+         box-shadow: 10px 10px 15px 0 red;
+         border: 1px black solid;
+            margin: 10px;
+      }
+      .item-left{
+  display: inline-block; 
+  width: 40%;
+      }
+      .header{
+    font-family: Poopins;
+    font-size: 18px;
+    font-weight: 600px;
+    font-stretch: normal;
+    line-height: 1.5;
+    letter-spacing: normal;
+    text-align: right;
+    color: black;
+      }
+
+      .description{
+      font-family: Pooplins;
+      font-size: 14px;
+      font-weight: normal;
+      font-stretch: normal;
+      font-style: italic;
+      line-height: 2;
+      letter-spacing: normal;
+      text-align: right;
+      color: black;
+    }
+    .item-right{
+  display: inline-block;
+   width: 55%;
+    vertical-align: top;
+    padding-top: 40px;
+    padding-left: 10px;
+    }
+
+    .selectbox{
+    width: 180px;
+    height: 40px;
+    background-color: white;
+    font-family: Poopins;
+    font-size: 15px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.53;
+    letter-spacing: normal;
+    text-align: left;
+    position: absolute;
+    margin-top: 5%;
+    margin-left: -56%;
+   
+
+    
+    
+        
+       
+    }
+    .searchbox{
+    
+    
+    width: 350px;;
+    height: 45px;
+    background-color: white;
+    font-family: pooping;
+    font-size: 15px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.53;
+    letter-spacing: normal;
+    text-align: left;
+    color: white;
+    position: absolute;
+    margin-top: 5%;
+    margin-left: -44%;
+    
+
+    
+    
+        
+       
+    
+}
+.search{
+    text-align: center;
+    padding-right: 50px;
+  } 
+
+   .rating {
+      color: #FFD700; /* Set the color for the stars */
+    }
+    .card-slider {
+        overflow-x: auto;
+        white-space: nowrap;
+        padding-bottom: 15px; /* Ensure cards align properly */
+    }
+    .card {
+        display: inline-block;
+        width: 300px; /* Adjust as needed */
+        margin-right: 15px; /* Adjust spacing between cards */
+    }
+  
+    .rating-stars {
+      color: gold;
+      
+     
+    }
+
+  .offer {
+
+    padding: 50px;
+    width: 50%;
+    height: 50px;
+
+
+  }
+</style>
+</head>
+
+<nav class="navbar navbar-expand-lg navbar-red bg-grey">
+    <a class="navbar-brand" href="#">SEVEN WONDER RESTURANT</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#vision">Vision</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#testimonial">Testimonial</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+<body style="background-color: bisque;">
+    <section style="height: 400px;width: 100%;background-image: url(https://img.freepik.com/free-photo/spices-mix-wooden-spoons-brown-wooden-top-view_106006-1762.jpg?size=626&ext=jpg);">
+        <div class="navbar" style="display: flex; justify-content: end;padding: 20px;gap: 10px;">
+             <a href="loginpage.html">  <button> Sign Up </button>  </a>
+             <a href="login2.html">
+            <button>
+                <i class="fa-solid fa-user">Login</i>
+            </button>
+            </a>
+        </div>
+    </section>
+    
+
+
+                     <div  class="walpaper-content">
+                     <div class="logo"> e!</div>
+                     <div class="heading"> Find the best resturant  cafee and bar </div>
+                     
+             <div class="search">
+                <select class="selectbox">
+                    <option>select</option>
+                    <option>mumbai</option>
+                    <option>delhi</option>
+                    <option>ranchi</option>
+                </select>
+                <input class="searchbox" type="text" placeholder="search the resturant">
+                </div>
+                 </div>
+              
+                     <div class="container">
+                        <div class="row">
+                          <a href="breakfast.html">
+                    <div class="col-lg-4 col-md-6 col-sm-12 item3">
+                        <div name="left" class="item-left">
+                        <img src="IMAGE/shutterstock_305270834.jpg" height="200px" width="200px">
+                        </div>
+                        <div name="right" class="item-right">
+            <div class="header"> Breakfast</div>
+            <div class="description"> Start your day with exclusive breakfast </div>
+                        </a>
+                 
+                       </div>
+                        </div>
+                        
+                      
+                        
+    
+                    
+                    <div class="col-lg-4 col-md-6 col-sm-12 item3">
+                        <div name="left" class="item-left">
+                          <a href="lunch.html">
+                        <img src="IMAGE/shutterstock_351721442.jpg" height="200px" width="200px">
+                        </div>
+                        <div name="right" class="item-right">
+                            <div class="header"> Lunch</div>
+                            <div class="description"> Start your day with exclusive Lunch </div>
+                        </a>
+                        
+                      </div>
+
+                    </div>
+                    
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 item3">
+                        <div name="left" class="item-left">
+                          <a href="snacks.html">
+                        <img src="IMAGE/shutterstock_476864884 (2).jpg" height="200px" width="200px">
+                        </div>
+                        <div name="right" class="item-right">
+                            <div class="header"> snacks</div>
+                            <div class="description"> Start your day with exclusive snacks </div>
+                        </a>
+                            </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6 col-sm-12 item3">
+                        <div name="left" class="item-left">
+                          <a href="drink.html">
+                        <img src="IMAGE/shutterstock_1130181932.jpg" height="200px" width="200px">
+                        </div>
+                        <div name="right" class="item-right">
+                            <div class="header"> Drinks</div>
+                            <div class="description"> Start your day with exclusive Drinks</div>
+                        </a>
+                            </div>
+                        
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 item3">
+                        <div name="left" class="item-left">
+                          <a href="Dinner.html">
+                        <img src="IMAGE/shutterstock_1154073754.jpg" height="200px" width="200px">
+                        </div>
+                        <div name="right" class="item-right">
+                        <div class="header"> Dinner </div>
+                            <div class="description"> Start your day with amzing Dinnner </div>
+                        </a>
+                            </div>
+
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 item3">
+                        <div name="left" class="item-left">
+                          <a href="Nightlife.html">
+                        <img src="IMAGE/shutterstock_1304064250.jpg" height="200px" width="200px">
+                        </div>
+                        <div name="right" class="item-right">
+                        <div class="header"> Night life</div>
+
+                            <div class="description"> Enjoy the night life </div>
+                        </a>
+                            </div>
+
+                    </div>
+                    
+           </div>
+           </div>
+
+           <section>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 offer">
+
+           <button type="button" class="btn btn-primary" id="offerButton">
+            Today's Special Offer
+          </button>
+          </div>
+          
+          <!-- Modal -->
+          <div class="modal fade" id="offerModal" tabindex="-1" role="dialog" aria-labelledby="offerModalLabel" aria-hidden="true">
+            <div class="modal-dialog" role="document">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="offerModalLabel">Today's Special Offer</h5>
+                  <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                  </button>
+                </div>
+                <div class="modal-body">
+                  <img src="IMAGE/button1.jpg" class="img-fluid" alt="Offer Image">
+                  <p>Here is today's special offer description. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+          </div>
+          </section>
+          
+
+           
+           <section class="part">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-md-12 ">
+                        <h1 class="text-success text uppercase text-center">Interior Design</h1>
+                    </div>
+                </div>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="owl-carousel owl-theme" id="partner">
+                                <div class="item">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="IMAGE/OIP (1).jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Drawing room</h5>
+                                            <p class="card-text">Some quick example text to build on the card title and make
+                                                up the
+                                                bulk of the card's content.</p>
+                                            <a href="#" class="btn btn-primary">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="IMAGE/restu3.jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Food zone</h5>
+                                            <p class="card-text">Some quick example text to build on the card title and make
+                                                up the
+                                                bulk of the card's content.</p>
+                                            <a href="#" class="btn btn-primary">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="IMAGE/restaurant-interiors-7.jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Top Floor</h5>
+                                            <p class="card-text">Some quick example text to build on the card title and make
+                                                up the
+                                                bulk of the card's content.</p>
+                                            <a href="#" class="btn btn-primary">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="IMAGE/RESTAU1.jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Ground Floor</h5>
+                                            <p class="card-text">Some quick example text to build on the card title and make
+                                                up the
+                                                bulk of the card's content.</p>
+                                            <a href="#" class="btn btn-primary">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="IMAGE/caino.jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">casino</h5>
+                                            <p class="card-text">Some quick example text to build on the card title and make
+                                                up the
+                                                bulk of the card's content.</p>
+                                            <a href="#" class="btn btn-primary">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="IMAGE/barzone.jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Bar zone</h5>
+                                            <p class="card-text">Some quick example text to build on the card title and make
+                                                up the
+                                                bulk of the card's content.</p>
+                                            <a href="#" class="btn btn-primary">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="IMAGE/swimmming pool.jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">swimming Pool</h5>
+                                            <p class="card-text">Some quick example text to build on the card title and make
+                                                up the
+                                                bulk of the card's content.</p>
+                                            <a href="#" class="btn btn-primary">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="card" style="width: 18rem;">
+                                        <img src="IMAGE/Dancing zonne.jpg" class="card-img-top" alt="...">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Dancing Zone</h5>
+                                            <p class="card-text">Some quick example text to build on the card title and make
+                                                up the
+                                                bulk of the card's content.</p>
+                                            <a href="#" class="btn btn-primary">Read More</a>
+                                        </div>
+                                    </div>
+                                </div>
+    
+    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        
+
+       
+
+    
+      <section id="about" class="py-5">
+        <div class="container">
+          <div class="row">
+            <div class="col text-center">
+              <h2>About Us</h2>
+              <p>In a digital age, when everyone gets their information online, if you don’t have a restaurant website, you practically don’t exist. How can people find your business?
+    
+                Sure, you may get some visits from people who happen to walk by your storefront, but you won’t get enough clients to make a steady profit. You need to create a digital presence, so people can find you when they search for keywords related to your business, such as “Chinese food near me” or “Italian food in Vancouver.”
+                
+                Therefore, you should focus on getting an optimized website that will increase your online presence and attract more clients. No need to start learning coding, design, or copywriting. With GloriaFood, you can get a sales-optimized website in a matter of minutes.
+                
+                After creating an account, filling in the relevant information, and adding an attractive menu, you can request a customized website with keyword-rich texts and mouth-watering images. What's more, the website is not only intuitive but already SEO-optimized.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="vision" class="py-5 bg-light">
+        <div class="container">
+          <div class="row">
+            <div class="col text-center">
+              <h2>Vision</h2>
+              <p>Once you’ve defined your value statement, you can move onto your vision statement. Your vision is all about why your restaurant concept matters, and how it can influence people and the larger community around it.
+    
+                One way to hone in on your vision statement is to think about it as the “what” portion of your restaurant’s goals. What are you aspiring to do? How does this vision set you apart from your competitors? It might help to think back to your original motivations for opening the restaurant. Think about what you imagined for your concept, and what that might mean to other people.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonial">
+      <!-- Carousel wrapper -->
+<!-- Carousel wrapper -->
+<div id="carouselMultiItemExample" data-mdb-carousel-init class="carousel slide carousel-dark text-center" data-mdb-ride="carousel">
+  <!-- Controls -->
+  <div class="d-flex justify-content-center mb-4">
+    <button data-mdb-button-init class="carousel-control-prev position-relative" type="button"
+      data-mdb-target="#carouselMultiItemExample" data-mdb-slide="prev">
+      <span class="carousel-control-prev-icon text-body" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button data-mdb-button-init class="carousel-control-next position-relative" type="button"
+      data-mdb-target="#carouselMultiItemExample" data-mdb-slide="next">
+      <span class="carousel-control-next-icon text-body" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!-- Inner -->
+  <div class="carousel-inner py-4">
+    <!-- Single item -->
+    <div class="carousel-item active">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4">
+            <img class="rounded-circle shadow-1-strong mb-4"
+              src="IMAGE/IMG_20240624_090220.jpg" alt="avatar"
+              style="width: 150px;" />
+            <h5 class="mb-3">Munesh</h5>
+            <p>web developer</p>
+            <p class="text-muted">
+              <i class="fas fa-quote-left pe-2"></i>
+              Interior design are good and food  is also tasty.
+              waitor service are great
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center text-warning mb-0">
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <img class="rounded-circle shadow-1-strong mb-4"
+              src= "IMAGE/prince.jpg" alt="avatar" style="width: 150px;" />
+            <h5 class="mb-3">Prince</h5>
+            <p>Web Developer</p>
+            <p class="text-muted">
+              <i class="fas fa-quote-left pe-2"></i>
+              Interior design are good and food  is also tasty.
+              wettor service are great.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center text-warning mb-0">
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li>
+                <i class="fas fa-star-half-alt fa-sm"></i>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <img class="rounded-circle shadow-1-strong mb-4"
+              src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(10).webp" alt="avatar"
+              style="width: 150px;" />
+            <h5 class="mb-3">Maria Kate</h5>
+            <p>Photographer</p>
+            <p class="text-muted">
+              <i class="fas fa-quote-left pe-2"></i>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis
+              praesentium voluptatum deleniti atque corrupti.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center text-warning mb-0">
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="far fa-star fa-sm"></i></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Single item -->
+    <div class="carousel-item">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4">
+            <img class="rounded-circle shadow-1-strong mb-4"
+              src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(3).webp" alt="avatar"
+              style="width: 150px;" />
+            <h5 class="mb-3">John Doe</h5>
+            <p>UX Designer</p>
+            <p class="text-muted">
+              <i class="fas fa-quote-left pe-2"></i>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod eos id
+              officiis hic tenetur quae quaerat ad velit ab hic tenetur.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center text-warning mb-0">
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <img class="rounded-circle shadow-1-strong mb-4"
+              src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(4).webp" alt="avatar"
+              style="width: 150px;" />
+            <h5 class="mb-3">Alex Rey</h5>
+            <p>Web Developer</p>
+            <p class="text-muted">
+              <i class="fas fa-quote-left pe-2"></i>
+              Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis
+              suscipit laboriosam, nisi ut aliquid commodi.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center text-warning mb-0">
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li>
+                <i class="fas fa-star-half-alt fa-sm"></i>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <img class="rounded-circle shadow-1-strong mb-4"
+              src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(5).webp" alt="avatar"
+              style="width: 150px;" />
+            <h5 class="mb-3">Maria Kate</h5>
+            <p>Photographer</p>
+            <p class="text-muted">
+              <i class="fas fa-quote-left pe-2"></i>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis
+              praesentium voluptatum deleniti atque corrupti.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center text-warning mb-0">
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="far fa-star fa-sm"></i></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Single item -->
+    <div class="carousel-item">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4">
+            <img class="rounded-circle shadow-1-strong mb-4"
+              src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(6).webp" alt="avatar"
+              style="width: 150px;" />
+            <h5 class="mb-3">Anna Deynah</h5>
+            <p>UX Designer</p>
+            <p class="text-muted">
+              <i class="fas fa-quote-left pe-2"></i>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod eos id
+              officiis hic tenetur quae quaerat ad velit ab hic tenetur.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center text-warning mb-0">
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <img class="rounded-circle shadow-1-strong mb-4"
+              src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(8).webp" alt="avatar"
+              style="width: 150px;" />
+            <h5 class="mb-3">John Doe</h5>
+            <p>Web Developer</p>
+            <p class="text-muted">
+              <i class="fas fa-quote-left pe-2"></i>
+              Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis
+              suscipit laboriosam, nisi ut aliquid commodi.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center text-warning mb-0">
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li>
+                <i class="fas fa-star-half-alt fa-sm"></i>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 d-none d-lg-block">
+            <img class="rounded-circle shadow-1-strong mb-4"
+              src="https://mdbcdn.b-cdn.net/img/Photos/Avatars/img%20(7).webp" alt="avatar"
+              style="width: 150px;" />
+            <h5 class="mb-3">Maria Kate</h5>
+            <p>Photographer</p>
+            <p class="text-muted">
+              <i class="fas fa-quote-left pe-2"></i>
+              At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis
+              praesentium voluptatum deleniti atque corrupti.
+            </p>
+            <ul class="list-unstyled d-flex justify-content-center text-warning mb-0">
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="fas fa-star fa-sm"></i></li>
+              <li><i class="far fa-star fa-sm"></i></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Inner -->
+</div>
+<!-- Carousel wrapper -->
+ </section>
+
+        <section>
+
+
+      <div class="container mt-5">
+        <div class="row">
+          <div class="col-md-12 offset-md-12">
+            <div class="card">
+              <div class="card-body">
+                <h5 class="card-title"> Please Rate Your Experience</h5>
+                <p class="card-text">Please rate our service:</p>
+      
+                <!-- Rating stars -->
+                <div class="rating-stars" >
+                  <span class="star" data-value="1">&#9733;</span>
+                  <span class="star" data-value="2">&#9733;</span>
+                  <span class="star" data-value="3">&#9733;</span>
+                  <span class="star" data-value="4">&#9733;</span>
+                  <span class="star" data-value="5">&#9733;</span>
+                </div>
+      
+                <!-- Hidden input to store the selected rating -->
+                <input type="hidden" name="rating" id="rating">
+      
+                <!-- Comment box -->
+                <div class="form-group mt-3">
+                  <label for="comment">Additional Comments (optional)</label>
+                  <textarea class="form-control" id="comment" rows="3"></textarea>
+                </div>
+      
+                <!-- Submit button -->
+                <button type="submit" class="btn btn-primary">Submit Rating</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </section>
+      
+      
+    
+      <!-- Bootstrap JS and dependencies -->
+      
+    <div class="conatainer-fluid">
+        <div class="row">
+            <div class="col-md-12">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14645.374182777881!2d85.38451025065626!3d23.411953962441043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f4e47fb903dd59%3A0xb64ee331d60937bd!2sButi%2C%20Jharkhand%20835217!5e0!3m2!1sen!2sin!4v1718863252380!5m2!1sen!2sin" 
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+</section><section>
+    <div class="container-fluid bg-dark text-light">
+        <div class="row">
+            <div class="col-md-3 md-2 mt-5">
+                <div class="row">
+                    <div class="col-md-12">
+                        <h3 class="text uppercase text-center">About Us</h3>
+                        <hr>
+                    </div>
+                    <div class="col-md-12">
+                        <p style="text-align: justify;">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            Dolor tenetur sequi explicabo dolore. Amet eligendi, quam praesentium obcaecati
+                            perferendis neque?</p>
+                        <button type="button" class="btn btn-success">More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 md-2 mt-5">
+                <div class="row text-center">
+                    <div class="col-md-12">
+                        <h3 class="text-uppercase text-center">Quick Link</h3>
+                        <hr>
+                    </div>
+                    <div class="col-md-12">
+                        <a class="text-light" href="#">Home</a>
+                    </div>
+                    <div class="col-md-12">
+                        <a class="text-light" href="#About">About</a>
+                    </div>
+                    <div class="col-md-12">
+                        <a class="text-light" href="#">Gallery</a>
+                    </div>
+                    <div class="col-md-12">
+                        <a class="text-light" href="#">Team & Condtion</a>
+                    </div>
+                    <div class="col-md-12">
+                        <a class="text-light" href="#">Privacy & Policy</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 md-2 mt-5">
+                <div class="row">
+                    <div class="col-md-12">
+                        <h3 class="text-uppercase text-center">Link</h3>
+                        <hr>
+                    </div>
+                    <div class="col-md-12">
+                        <span class="font-size:x-large; font-weight:700">Mobile : </span>
+                        <span class="mt-5" style="font-size: medium; font-weight:700;">+91-1234567890,
+                            +91-1234567890</span>
+                    </div>
+                    <div class="col-md-12">
+                        <span class="font-size:x-large; font-weight:700">Email : </span>
+                        <span class="mt-5" style="font-size: mediumx ; font-weight:700;">admin@gmail.com</span>
+                    </div>
+                    <div class="col-md-12">
+                        <span class="font-size:x-large; font-weight:700">Website : </span>
+                        <span class="mt-5" style="font-size: mediumx ; font-weight:700;">www.google.com</span>
+                    </div>
+                    <div class="col-md-12">
+                        <span class="font-size:x-large; font-weight:700">Address : </span>
+                        <span class="mt-5" style="font-size: mediumx ; font-weight:700;">B.I.T Mesra Ranchi</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 md-2 mt-5">
+                <div class="row">
+                    <div class="col-md-12">
+                        <h3 class="text-uppercase text-center">Contact Us</h3>
+                        <hr>
+                    </div>
+                    <div class="col-md-12 mb-1">
+                        <input type="text" name="Name" class="form-control" placeholder="Enter Your Name">
+                    </div>
+                    <div class="col-md-12 mb-1">
+                        <input type="text" name="Mobile" class="form-control" placeholder="Enter Your Mobile No.">
+                    </div>
+                    <div class="col-md-12 mb-1">
+                        <textarea type="text" name="Message" class="form-control"
+                            placeholder="Enter Your Meaasage"></textarea>
+                    </div>
+                    <div class="col-md-12 mb-1 mt-2 text-center">
+                        <button type="button" class="btn btn-sm btn-success">Submit</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br><br>
+    </div>
+</section>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    $(document).ready(function() {
+        var owl = $("#partner");
+        owl.owlCarousel({
+            loop: true,
+            margin: 10,
+            nav: false,
+            autoplay: true,
+            autoplayTimeout: 2000,
+            responsive:{
+            0: {
+                items: 1
+            },
+            375: {
+                items: 2
+            },
+            600: {
+                items: 3
+            },
+            960: {
+                items: 4
+            },
+            1200: {
+                items: 4
+            }
+        }
+
+    })
+})
+</script>
+
+
+
+
+<script>
+    // JavaScript to handle the rating stars
+    $('.star').on('click', function() {
+      var value = $(this).data('value');
+      $('#rating').val(value);
+      $('.star').removeClass('text-warning');
+      $(this).prevAll('.star').addBack().addClass('text-warning');
+    });
+  </script>
+
+  <!-- Bootstrap JS, jQuery and Popper.js -->
+
+  <script>
+    $(document).ready(function(){
+      $('#offerButton').click(function(){
+        $('#offerModal').modal('show');
+      });
+    });
+  </script>
+ 
+</body>
+
+
+
+
+           
+</body>
+
+
+
+
+
+</html>
